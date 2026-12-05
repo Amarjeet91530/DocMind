@@ -18,8 +18,8 @@ class Settings(BaseSettings):
     openai_api_key: str | None = None
     openai_model: str = "gpt-4o-mini"
     max_upload_mb: int = Field(default=20, ge=1, le=100)
-    chunk_size: int = Field(default=900, ge=100, le=5000)
-    chunk_overlap: int = Field(default=150, ge=0, le=1000)
+    chunk_size: int = Field(default=180, ge=50, le=500)
+    chunk_overlap: int = Field(default=30, ge=0, le=100)
     top_k: int = Field(default=5, ge=1, le=20)
 
     model_config = SettingsConfigDict(
