@@ -18,6 +18,8 @@ env/
 .env.*
 !.env.example
 
+/data/
+
 # Build artifacts
 build/
 dist/
